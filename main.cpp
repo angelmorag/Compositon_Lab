@@ -4,32 +4,6 @@
 // The following classes are declared inline for students to refactor
 // into separate header and implementation files.
 
-class Page {
-public:
-    Page() : pageNumber(0), content("Empty Page") {}
-    Page(int num, const std::string& text) : pageNumber(num), content(text) {}
-
-    void setPageNumber(int num) {
-        pageNumber = num;
-    }
-
-    int getPageNumber() const {
-        return pageNumber;
-    }
-
-    void setContent(const std::string& text) {
-        content = text;
-    }
-
-    std::string getContent() const {
-        return content;
-    }
-
-private:
-    int pageNumber;
-    std::string content;
-};
-
 class Book {
 public:
     Book() : title("Untitled"), author("Unknown") {}
