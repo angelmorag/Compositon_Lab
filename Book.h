@@ -1,40 +1,25 @@
 #ifndef BOOK_H
 #define BOOK_H
 
+#include <string>
+#include "Page.h"
+
 class Book {
 public:
-    Book() : title("Untitled"), author("Unknown") {}
-    Book(const std::string& t, const std::string& a) : title(t), author(a) {}
+    Book();
+    Book(const std::string& t, const std::string& a);
 
-    void setTitle(const std::string& t) {
-        title = t;
-    }
 
-    std::string getTitle() const {
-        return title;
-    }
+    void setTitle(const std::string& t);
+    std::string getTitle() const;
 
-    void setAuthor(const std::string& a) {
-        author = a;
-    }
-
-    std::string getAuthor() const {
-        return author;
-    }
+    void setAuthor(const std::string& a);
+    std::string getAuthor() const;
 
     // Aggregation: Book contains a Page
-    void setPageDetails(int pageNum, const std::string& pageContent) {
-        currentPage.setPageNumber(pageNum);
-        currentPage.setContent(pageContent);
-    }
-
-    int getCurrentPageNumber() const {
-        return currentPage.getPageNumber();
-    }
-
-    std::string getCurrentPageContent() const {
-        return currentPage.getContent();
-    }
+    void setPageDetails(int pageNum, const std::string& pageContent);
+    int getCurrentPageNumber() const;
+    std::string getCurrentPageContent() const;
 
 private:
     std::string title;
