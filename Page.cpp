@@ -16,12 +16,12 @@ int Page::getPageNumber() const {
     return pageNumber;
 }
 
-//Setter for content
-std::string Page::getContent() const {
-    return content;
+// Setter for content
+void Page::setContent(const std::string& text) {
+    content = text;
 }
 
-//Getter for content
+// Getter for content
 std::string Page::getContent() const {
     return content;
 }
